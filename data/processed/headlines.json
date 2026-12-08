@@ -1,0 +1,111 @@
+{
+  "file_2023": {
+    "name": "MUP_DPR_RY25_P04_V10_DY23_Geo.csv",
+    "bytes": 14091098,
+    "rows_total": 115936,
+    "rows_national": 3607,
+    "rows_state": 112329,
+    "columns": [
+      "Prscrbr_Geo_Lvl",
+      "Prscrbr_Geo_Cd",
+      "Prscrbr_Geo_Desc",
+      "Brnd_Name",
+      "Gnrc_Name",
+      "Tot_Prscrbrs",
+      "Tot_Clms",
+      "Tot_30day_Fills",
+      "Tot_Drug_Cst",
+      "Tot_Benes",
+      "GE65_Sprsn_Flag",
+      "GE65_Tot_Clms",
+      "GE65_Tot_30day_Fills",
+      "GE65_Tot_Drug_Cst",
+      "GE65_Bene_Sprsn_Flag",
+      "GE65_Tot_Benes",
+      "LIS_Bene_Cst_Shr",
+      "NonLIS_Bene_Cst_Shr",
+      "Opioid_Drug_Flag",
+      "Opioid_LA_Drug_Flag",
+      "Antbtc_Drug_Flag",
+      "Antpsyct_Drug_Flag"
+    ],
+    "sha256": "876ff262c8a3eb0b8fca312f2004f14d42a8bfd01829e0695d64e34b5191f4f8"
+  },
+  "file_2022": {
+    "name": "MUP_DPR_RY24_P04_V10_DY22_Geo.csv",
+    "bytes": 14020859,
+    "rows_total": 115396,
+    "rows_national": 3584,
+    "sha256": "a26588a60a1e6db1d39b83d750ed68029b76d35bb08bd72a418172eca867f87"
+  },
+  "total_drug_cost_usd_2023": 275803243232.31,
+  "total_claims_2023": 1616932462,
+  "total_30day_fills_2023": 2949249174.1000004,
+  "total_benes_drug_pairs_2023": 478342154.0,
+  "unique_brand_names": 3458,
+  "unique_generic_names": 1945,
+  "cost_per_claim_usd": 170.57190062914947,
+  "cost_per_fill_usd": 93.51642636857727,
+  "total_drug_cost_usd_2022": 240365883168.89,
+  "total_claims_2022": 1543886604,
+  "total_30day_fills_2022": 2806573008.7,
+  "cost_growth_pct": 0.14743090656722013,
+  "claims_growth_pct": 0.04731296832989429,
+  "top5_cost": [
+    {
+      "brand": "Eliquis",
+      "generic": "Apixaban",
+      "cost": 18266125074.0,
+      "claims": 21185751,
+      "benes": 3925487.0,
+      "share": 0.06622882624557964
+    },
+    {
+      "brand": "Ozempic",
+      "generic": "Semaglutide",
+      "cost": 9190971977.9,
+      "claims": 6925667,
+      "benes": 1463887.0,
+      "share": 0.03332437961999748
+    },
+    {
+      "brand": "Jardiance",
+      "generic": "Empagliflozin",
+      "cost": 8836719625.4,
+      "claims": 8149965,
+      "benes": 1881944.0,
+      "share": 0.03203994094426511
+    },
+    {
+      "brand": "Trulicity",
+      "generic": "Dulaglutide",
+      "cost": 7360917528.3,
+      "claims": 5313751,
+      "benes": 938286.0,
+      "share": 0.026689017293751963
+    },
+    {
+      "brand": "Xarelto",
+      "generic": "Rivaroxaban",
+      "cost": 6306878500.6,
+      "claims": 6651363,
+      "benes": 1323475.0,
+      "share": 0.02286731086511443
+    }
+  ],
+  "top10_cost_sum": 71122255297.6,
+  "top10_cost_share": 0.25787316517410747,
+  "top5_states_cost": 102364065994.82,
+  "top5_states_share": 0.37114888423773323,
+  "brand_cost": 242860093923.2,
+  "brand_cost_share": 0.88055561304128,
+  "generic_cost": 32943149309.11,
+  "generic_cost_share": 0.11944438695871998,
+  "brand_claims_share": 0.2591313668610112,
+  "both_brand_generic_generics": 454,
+  "both_brand_generic_cost": 57305438006.829994,
+  "state_sum_cost": 275302016533.8,
+  "states50_dc_cost": 272346535278.95996,
+  "missing_tot_benes_national": 196,
+  "missing_geo_desc_rows": 1
+}

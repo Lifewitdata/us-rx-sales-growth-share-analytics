@@ -1,0 +1,9 @@
+# Raw CMS files are large and re-downloadable; do not commit them
+data/raw/
+# Python / venv
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Streamlit / OS
+.DS_Store

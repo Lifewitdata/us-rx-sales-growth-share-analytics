@@ -1,0 +1,2 @@
+data_year,rows_national,total_drug_cost_usd,total_claims,total_30day_fills,total_benes_drug_pairs,unique_brand_names,unique_generic_names,cost_per_claim_usd,cost_per_30day_fill_usd
+2023,3607,275803243232.31,1616932462,2949249174.1000004,478342154.0,3458,1945,170.57190062914947,93.51642636857727
