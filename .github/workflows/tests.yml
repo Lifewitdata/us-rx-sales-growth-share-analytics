@@ -8,5 +8,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Download and verify CMS source data
+        run: |
+          mkdir -p data/raw
+          curl --fail --location --retry 3 \
+            https://data.cms.gov/sites/default/files/2025-04/9fe6b8a6-0cb9-4b7c-9760-87800da010a8/MUP_DPR_RY25_P04_V10_DY23_Geo.csv \
+            --output data/raw/MUP_DPR_RY25_P04_V10_DY23_Geo.csv
+          curl --fail --location --retry 3 \
+            https://data.cms.gov/sites/default/files/2024-05/410ed206-d782-4dba-b442-6bcd45ae2016/MUP_DPR_RY24_P04_V10_DY22_Geo.csv \
+            --output data/raw/MUP_DPR_RY24_P04_V10_DY22_Geo.csv
+          echo "876ff262c8a3eb0b8fca312f2004f14d42a8bfd01829e0695d64e34b5191f4f8  data/raw/MUP_DPR_RY25_P04_V10_DY23_Geo.csv" | sha256sum --check --strict
+          test "$(stat -c %s data/raw/MUP_DPR_RY24_P04_V10_DY22_Geo.csv)" = "14020859"
       - run: pip install -r requirements.txt
       - run: python -m pytest tests/ -q

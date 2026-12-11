@@ -24,7 +24,7 @@ generic name, and where prescribing is expensive or concentrated.
   - 2023: `MUP_DPR_RY25_P04_V10_DY23_Geo.csv`, 14,091,098 bytes, 115,936 rows,
     22 columns, SHA-256 `876ff262c8a3eb0b8fca312f2004f14d42a8bfd01829e0695d64e34b5191f4f8`
   - 2022: `MUP_DPR_RY24_P04_V10_DY22_Geo.csv`, 14,020,859 bytes, 115,396 rows,
-    22 columns, SHA-256 `a26588a60a1e6db1d39b83d750ed68029b76d35bb08bd72a418172eca867f87`
+    22 columns
 - **This is NOT IQVIA data.** IQVIA NSP / NPA / Xponent are proprietary and
   licensed and were not used. Do not present any number here as IQVIA data.
 - **Grain:** one row per drug per geography. National rows (3,607 in 2023)
@@ -228,9 +228,11 @@ python -m venv .venv
 
 The notebook re-reads the raw CSVs in `data/raw/` and rebuilds the tables in
 `data/processed/`. The raw files are git-ignored; download them from the links
-above if they are missing. The Excel pack is
-`US_Rx_Sales_Growth_Share_KPI_Pack_2023.xlsx` (build it again with the
-notebook numbers if you change the analysis).
+above if they are missing. The GitHub Actions test workflow downloads both
+source files, verifies their SHA-256 checksum (2023) and file size (2022), and
+then runs pytest. The Excel pack is
+`US_Rx_Sales_Growth_Share_KPI_Pack_2023.xlsx` (build it again with the notebook
+numbers if you change the analysis).
 
 ## Project structure
 
