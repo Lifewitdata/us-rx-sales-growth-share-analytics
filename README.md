@@ -228,9 +228,10 @@ python -m venv .venv
 
 The notebook re-reads the raw CSVs in `data/raw/` and rebuilds the tables in
 `data/processed/`. The raw files are git-ignored; download them from the links
-above if they are missing. The Excel pack is
-`US_Rx_Sales_Growth_Share_KPI_Pack_2023.xlsx` (build it again with the
-notebook numbers if you change the analysis).
+above if they are missing. The GitHub Actions test workflow downloads both
+source files and verifies their SHA-256 checksums before running pytest. The
+Excel pack is `US_Rx_Sales_Growth_Share_KPI_Pack_2023.xlsx` (build it again
+with the notebook numbers if you change the analysis).
 
 ## Project structure
 
